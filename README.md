@@ -128,7 +128,7 @@ python src/live_prediction.py
 
 B.Tech – Computer Science and Engineering
 
-GitHub: https://github.com/bhawnap patidar073-jpg
+GitHub: https://github.com/bhawnapatidar073-jpg
 
 ---
 
